@@ -7,7 +7,9 @@
 ## 📌 Project Highlights
 
 * **Data Ingestion & Dataset Parsing:** Loaded the 14-attribute housing dataset, mapped full feature names (including `CRIM`, `RM`, `LSTAT`, `PTRATIO`, `NOX`), and verified zero missing values across all $506$ rows.
+
 * **Exploratory Data Analysis (EDA):** Generated descriptive statistics and computed a feature correlation heatmap to identify strong linear relationships—highlighting average rooms per dwelling (`RM`) as a key positive driver and lower-status population percentage (`LSTAT`) as a key negative driver of price.
+
 * **Regression Modeling & Diagnostics:** Split data into training and testing sets, trained Scikit-Learn's `LinearRegression` model, and evaluated performance using Mean Absolute Error (MAE $\approx 3.19$), Residuals analysis, and Actual vs. Predicted diagnostic scatter plots.
 
 ---
